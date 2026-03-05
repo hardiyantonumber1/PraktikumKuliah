@@ -1,2 +1,4 @@
 # Praktikum1
-Tugas praktikum OOP Java Perpustakaan
+Nama : Hardiyanto Jaya Pranata
+NIM  : 255150701111015
+Mata Kuliah : Pemrograman Lanjut
